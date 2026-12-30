@@ -1,0 +1,17 @@
+:root{--bg:#f6f4ef;--card:#fff;--ink:#22262b;--soft:#6c727a;--line:#e6e1d8;--accent:#2f6f8f}
+@media (prefers-color-scheme:dark){:root{--bg:#141619;--card:#1e2125;--ink:#eceef0;--soft:#9aa1a9;--line:#2e3237;--accent:#7cc0e0}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","PingFang SC","PingFang TC",sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.brand{font-weight:800;letter-spacing:.12em;color:var(--ink)}
+.langs{display:flex;gap:12px;font-size:13px}.langs a{color:var(--soft)}.langs a.on{color:var(--accent);font-weight:700}
+header{padding:40px 0 10px}header h1{font-size:clamp(26px,4vw,36px);line-height:1.4;margin:0 0 14px}header p{color:var(--soft);max-width:640px;margin:0;font-size:16px}
+h2{font-size:14px;letter-spacing:.08em;color:var(--soft);margin:44px 0 14px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.app{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.app img{width:64px;height:64px;border-radius:15px;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.app h3{font-size:17px;margin:0 0 6px;line-height:1.4}.app h3 a{color:inherit}.app h3 small{display:block;font-size:12.5px;color:var(--soft);font-weight:500;margin-top:2px}
+.app p{margin:0 0 10px;font-size:13.5px;color:var(--soft);line-height:1.65}
+.links{display:flex;gap:16px;font-size:13.5px;font-weight:700}
+footer{color:var(--soft);font-size:13px;text-align:center;padding:60px 0 40px}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://natsukawa-tn.github.io/sitemap.xml
